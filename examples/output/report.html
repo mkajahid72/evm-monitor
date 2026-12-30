@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earned value performance report</title>
+<style>
+:root{--ink:#1c2430;--muted:#5d6878;--line:#d9dee6;--bg:#f6f7f9;--card:#fff;
+--green:#1e8e4e;--amber:#c97a00;--red:#c62f2f;--grey:#7a8494;--pv:#2f62c9;--ev:#1e8e4e;--ac:#c62f2f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:0 0 10px}
+.meta{color:var(--muted);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:0 0 16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0 0}
+.kpi{border:1px solid var(--line);border-radius:6px;padding:8px 10px}
+.kpi b{display:block;font-size:17px}.kpi span{color:var(--muted);font-size:12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600}
+tr.project td{font-weight:600;background:#fafbfc}
+td.wp{padding-left:22px}
+.badge{display:inline-block;padding:1px 8px;border-radius:10px;color:#fff;font-size:12px;font-weight:600}
+.GREEN{background:var(--green)}.AMBER{background:var(--amber)}.RED{background:var(--red)}.NOT_STARTED{background:var(--grey)}
+ul.alerts{list-style:none;margin:0;padding:0}
+ul.alerts li{padding:5px 0;border-bottom:1px solid var(--line)}
+ul.alerts li:last-child{border-bottom:0}
+svg{max-width:100%;height:auto}
+svg text{font:11px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#5d6878}
+.note{color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>Earned value performance report</h1>
+<p class="meta">Portfolio &middot; Data date: period 10 (2026-11-01; periods are months from 2026-01-01)</p>
+<p class="note">Note: SYNTHETIC, ILLUSTRATIVE DATA ONLY. Project names, budgets and progress figures are invented for demonstration and do not describe any real project.</p>
+<section class="card">
+<h2>Portfolio <span class="badge GREEN">GREEN</span></h2>
+<div class="kpis">
+<div class="kpi"><b>67,000,000</b><span>BAC</span></div>
+<div class="kpi"><b>32,323,000</b><span>PV</span></div>
+<div class="kpi"><b>30,975,000</b><span>EV</span></div>
+<div class="kpi"><b>32,503,000</b><span>AC</span></div>
+<div class="kpi"><b>0.95</b><span>CPI</span></div>
+<div class="kpi"><b>0.96</b><span>SPI</span></div>
+<div class="kpi"><b>0.97</b><span>SPI(t)</span></div>
+<div class="kpi"><b>1.04</b><span>TCPI</span></div>
+<div class="kpi"><b>70,305,117</b><span>EAC = BAC/CPI</span></div>
+<div class="kpi"><b>-3,305,117</b><span>VAC</span></div>
+<div class="kpi"><b>2028-01-25</b><span>Forecast finish</span></div>
+<div class="kpi"><b>+0.8</b><span>Delay (months)</span></div>
+</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="S-curve of planned value, earned value and actual cost for Portfolio"><line x1="56" y1="266.0" x2="704" y2="266.0" stroke="#e6e9ee"/><text x="50" y="270.0" text-anchor="end">0</text><line x1="56" y1="203.0" x2="704" y2="203.0" stroke="#e6e9ee"/><text x="50" y="207.0" text-anchor="end">20M</text><line x1="56" y1="140.0" x2="704" y2="140.0" stroke="#e6e9ee"/><text x="50" y="144.0" text-anchor="end">40M</text><line x1="56" y1="77.0" x2="704" y2="77.0" stroke="#e6e9ee"/><text x="50" y="81.0" text-anchor="end">60M</text><line x1="56" y1="14.0" x2="704" y2="14.0" stroke="#e6e9ee"/><text x="50" y="18.0" text-anchor="end">80M</text><text x="56.0" y="281" text-anchor="middle">0</text><text x="191.0" y="281" text-anchor="middle">5</text><text x="326.0" y="281" text-anchor="middle">10</text><text x="461.0" y="281" text-anchor="middle">15</text><text x="596.0" y="281" text-anchor="middle">20</text><text x="380.0" y="296" text-anchor="middle">Period</text><line x1="56" y1="266" x2="704" y2="266" stroke="#9aa3b0"/><line x1="56" y1="14" x2="56" y2="266" stroke="#9aa3b0"/><line x1="326.0" y1="14" x2="326.0" y2="266" stroke="#9aa3b0" stroke-dasharray="3 3"/><text x="322.0" y="24" text-anchor="end">data date</text><path d="M56.0,266.0 L83.0,264.0 L110.0,259.1 L137.0,251.6 L164.0,241.2 L191.0,229.9 L218.0,218.3 L245.0,205.4 L272.0,191.8 L299.0,177.8 L326.0,164.2 L353.0,153.6 L380.0,143.7 L407.0,130.8 L434.0,120.2 L461.0,109.6 L488.0,98.9 L515.0,88.3 L542.0,81.0 L569.0,73.8 L596.0,66.5 L623.0,63.6 L650.0,60.7 L677.0,57.8 L704.0,54.9" fill="none" stroke="#2f62c9" stroke-width="2" stroke-dasharray="6 3"/><path d="M56.0,266.0 L83.0,264.2 L110.0,259.6 L137.0,252.6 L164.0,242.7 L191.0,231.5 L218.0,219.7 L245.0,206.9 L272.0,193.5 L299.0,179.0 L326.0,163.6" fill="none" stroke="#c62f2f" stroke-width="2"/><path d="M56.0,266.0 L83.0,264.1 L110.0,259.5 L137.0,252.3 L164.0,242.5 L191.0,231.6 L218.0,220.2 L245.0,208.2 L272.0,195.6 L299.0,182.3 L326.0,168.4" fill="none" stroke="#1e8e4e" stroke-width="2"/><line x1="66" y1="40" x2="88" y2="40" stroke="#2f62c9" stroke-width="2" stroke-dasharray="6 3"/><text x="94" y="44">PV (planned value)</text><line x1="66" y1="55" x2="88" y2="55" stroke="#1e8e4e" stroke-width="2"/><text x="94" y="59">EV (earned value)</text><line x1="66" y1="70" x2="88" y2="70" stroke="#c62f2f" stroke-width="2"/><text x="94" y="74">AC (actual cost)</text></svg>
+</section>
+<section class="card"><h2>Projects and work packages</h2><div class="scroll"><table>
+<thead><tr><th>Item</th><th>Status</th><th>BAC</th><th>PV</th><th>EV</th><th>AC</th><th>% complete</th><th>CPI</th><th>SPI</th><th>SPI(t)</th><th>EAC BAC/CPI</th><th>EAC AC+(BAC-EV)</th><th>EAC AC+(BAC-EV)/(CPI&middot;SPI)</th><th>VAC</th><th>TCPI</th><th>Forecast finish</th><th>Delay</th></tr></thead><tbody>
+<tr class="project"><td>Industrial Park A</td><td><span class="badge AMBER">AMBER</span></td><td>35,500,000</td><td>19,494,000</td><td>18,554,000</td><td>20,040,000</td><td>52%</td><td>0.93</td><td>0.95</td><td>0.96</td><td>38,343,214</td><td>36,986,000</td><td>39,270,509</td><td>-2,843,214</td><td>1.10</td><td>2027-09-25</td><td>+0.8</td></tr>
+<tr><td class="wp">Site preparation and grading</td><td><span class="badge RED">RED (done)</span></td><td>4,200,000</td><td>4,200,000</td><td>4,200,000</td><td>4,234,000</td><td>100%</td><td>0.99</td><td>1.00</td><td>0.86</td><td>4,234,000</td><td>4,234,000</td><td>4,234,000</td><td>-34,000</td><td>-</td><td>2026-08-01</td><td>+1.0</td></tr>
+<tr><td class="wp">Internal roads and drainage</td><td><span class="badge RED">RED</span></td><td>6,500,000</td><td>6,500,000</td><td>5,824,000</td><td>6,933,000</td><td>90%</td><td>0.84</td><td>0.90</td><td>0.81</td><td>7,737,723</td><td>7,609,000</td><td>7,831,129</td><td>-1,237,723</td><td>-</td><td>2026-12-29</td><td>+1.9</td></tr>
+<tr><td class="wp">Utilities and substation</td><td><span class="badge RED">RED</span></td><td>9,800,000</td><td>7,683,000</td><td>7,419,000</td><td>7,728,000</td><td>76%</td><td>0.96</td><td>0.97</td><td>0.97</td><td>10,208,168</td><td>10,109,000</td><td>10,296,423</td><td>-408,168</td><td>1.15</td><td>2027-02-09</td><td>+0.3</td></tr>
+<tr><td class="wp">Standard factory shells</td><td><span class="badge GREEN">GREEN</span></td><td>15,000,000</td><td>1,111,000</td><td>1,111,000</td><td>1,145,000</td><td>7%</td><td>0.97</td><td>1.00</td><td>1.00</td><td>15,459,046</td><td>15,034,000</td><td>15,459,046</td><td>-459,046</td><td>1.00</td><td>2027-09-01</td><td>+0.0</td></tr>
+<tr class="project"><td>Logistics Zone B</td><td><span class="badge GREEN">GREEN</span></td><td>31,500,000</td><td>12,829,000</td><td>12,421,000</td><td>12,463,000</td><td>39%</td><td>1.00</td><td>0.97</td><td>0.98</td><td>31,606,513</td><td>31,542,000</td><td>32,235,332</td><td>-106,513</td><td>1.00</td><td>2028-01-17</td><td>+0.5</td></tr>
+<tr><td class="wp">Land grading and fill</td><td><span class="badge GREEN">GREEN (done)</span></td><td>3,100,000</td><td>3,100,000</td><td>3,100,000</td><td>2,995,000</td><td>100%</td><td>1.04</td><td>1.00</td><td>1.00</td><td>2,995,000</td><td>2,995,000</td><td>2,995,000</td><td>105,000</td><td>-</td><td>2026-06-01</td><td>+0.0</td></tr>
+<tr><td class="wp">Access road and gate complex</td><td><span class="badge GREEN">GREEN</span></td><td>5,400,000</td><td>5,215,000</td><td>5,312,000</td><td>5,157,000</td><td>98%</td><td>1.03</td><td>1.02</td><td>1.07</td><td>5,242,432</td><td>5,245,000</td><td>5,240,872</td><td>157,568</td><td>0.36</td><td>2026-11-14</td><td>-0.6</td></tr>
+<tr><td class="wp">Warehouse block 1</td><td><span class="badge AMBER">AMBER</span></td><td>12,000,000</td><td>4,514,000</td><td>4,009,000</td><td>4,311,000</td><td>33%</td><td>0.93</td><td>0.89</td><td>0.93</td><td>12,903,966</td><td>12,302,000</td><td>13,986,393</td><td>-903,966</td><td>1.04</td><td>2027-06-29</td><td>+0.9</td></tr>
+<tr><td class="wp">Warehouse block 2</td><td><span class="badge NOT_STARTED">NOT STARTED</span></td><td>11,000,000</td><td>0</td><td>0</td><td>0</td><td>0%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>11,000,000</td><td>-</td><td>-</td><td>1.00</td><td>-</td><td>-</td></tr>
+</tbody></table></div>
+<p class="note">VAC = BAC &minus; BAC/CPI. Delay = forecast finish &minus; planned finish, in months. Forecast finish = planned start + PD / SPI(t).</p></section>
+<section class="card"><h2>Alerts</h2>
+<ul class="alerts">
+<li><span class="badge AMBER">AMBER</span> <strong>Industrial Park A</strong>: CPI below 0.95 for 3 consecutive periods (now 0.93)</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Industrial Park A</strong>: Forecast cost overrun of 8.0% of budget (EAC 38,343,214 vs BAC 35,500,000)</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Industrial Park A</strong>: TCPI 1.10: remaining work must be delivered at 1.10 of budgeted cost efficiency to finish within BAC</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Industrial Park A</strong>: 3 of 4 work packages at RED: Site preparation and grading, Internal roads and drainage, Utilities and substation</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Site preparation and grading</strong>: SPI(t) below 0.90 for 4 consecutive periods (now 0.86)</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Site preparation and grading</strong>: Completed 1.0 periods later than planned (7.0 vs planned duration 6)</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Internal roads and drainage</strong>: CPI below 0.90 for 4 consecutive periods (now 0.84)</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Internal roads and drainage</strong>: SPI(t) below 0.90 for 5 consecutive periods (now 0.81)</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Internal roads and drainage</strong>: Forecast cost overrun of 19.0% of budget (EAC 7,737,723 vs BAC 6,500,000)</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Internal roads and drainage</strong>: Actual cost has reached the budget at completion while work remains; BAC is no longer achievable</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Internal roads and drainage</strong>: Forecast completion 1.9 periods later than planned (9.9 vs planned duration 8)</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Industrial Park A / Internal roads and drainage</strong>: CPI trending down: -0.019 per period over the last 4 periods</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Industrial Park A / Internal roads and drainage</strong>: SPI(t) trending down: -0.020 per period over the last 4 periods</li>
+<li><span class="badge RED">RED</span> <strong>Industrial Park A / Utilities and substation</strong>: TCPI 1.15: remaining work must be delivered at 1.15 of budgeted cost efficiency to finish within BAC</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Logistics Zone B / Warehouse block 1</strong>: CPI below 0.95 for 3 consecutive periods (now 0.93)</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Logistics Zone B / Warehouse block 1</strong>: SPI(t) below 0.95 for 5 consecutive periods (now 0.93)</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Logistics Zone B / Warehouse block 1</strong>: Forecast cost overrun of 7.5% of budget (EAC 12,903,966 vs BAC 12,000,000)</li>
+<li><span class="badge AMBER">AMBER</span> <strong>Logistics Zone B / Warehouse block 1</strong>: Forecast completion 0.9 periods later than planned (12.9 vs planned duration 12)</li>
+</ul>
+</section>
+<section class="card">
+<h2>Industrial Park A <span class="badge AMBER">AMBER</span></h2>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="S-curve of planned value, earned value and actual cost for Industrial Park A"><line x1="56" y1="266.0" x2="704" y2="266.0" stroke="#e6e9ee"/><text x="50" y="270.0" text-anchor="end">0</text><line x1="56" y1="203.0" x2="704" y2="203.0" stroke="#e6e9ee"/><text x="50" y="207.0" text-anchor="end">10M</text><line x1="56" y1="140.0" x2="704" y2="140.0" stroke="#e6e9ee"/><text x="50" y="144.0" text-anchor="end">20M</text><line x1="56" y1="77.0" x2="704" y2="77.0" stroke="#e6e9ee"/><text x="50" y="81.0" text-anchor="end">30M</text><line x1="56" y1="14.0" x2="704" y2="14.0" stroke="#e6e9ee"/><text x="50" y="18.0" text-anchor="end">40M</text><text x="56.0" y="281" text-anchor="middle">0</text><text x="191.0" y="281" text-anchor="middle">5</text><text x="326.0" y="281" text-anchor="middle">10</text><text x="461.0" y="281" text-anchor="middle">15</text><text x="596.0" y="281" text-anchor="middle">20</text><text x="380.0" y="296" text-anchor="middle">Period</text><line x1="56" y1="266" x2="704" y2="266" stroke="#9aa3b0"/><line x1="56" y1="14" x2="56" y2="266" stroke="#9aa3b0"/><line x1="326.0" y1="14" x2="326.0" y2="266" stroke="#9aa3b0" stroke-dasharray="3 3"/><text x="322.0" y="24" text-anchor="end">data date</text><path d="M56.0,266.0 L83.0,264.0 L110.0,259.1 L137.0,251.0 L164.0,238.3 L191.0,222.1 L218.0,205.7 L245.0,189.8 L272.0,174.1 L299.0,158.5 L326.0,143.2 L353.0,130.0 L380.0,116.8 L407.0,103.6 L434.0,94.9 L461.0,86.1 L488.0,77.4 L515.0,68.6 L542.0,59.9 L569.0,51.1 L596.0,42.4 L623.0,42.4 L650.0,42.4 L677.0,42.4 L704.0,42.4" fill="none" stroke="#2f62c9" stroke-width="2" stroke-dasharray="6 3"/><path d="M56.0,266.0 L83.0,264.3 L110.0,260.0 L137.0,252.6 L164.0,240.7 L191.0,225.0 L218.0,208.1 L245.0,192.0 L272.0,176.1 L299.0,158.9 L326.0,139.7" fill="none" stroke="#c62f2f" stroke-width="2"/><path d="M56.0,266.0 L83.0,264.2 L110.0,259.9 L137.0,252.6 L164.0,240.9 L191.0,225.9 L218.0,210.0 L245.0,195.4 L272.0,181.2 L299.0,166.0 L326.0,149.1" fill="none" stroke="#1e8e4e" stroke-width="2"/><line x1="66" y1="40" x2="88" y2="40" stroke="#2f62c9" stroke-width="2" stroke-dasharray="6 3"/><text x="94" y="44">PV (planned value)</text><line x1="66" y1="55" x2="88" y2="55" stroke="#1e8e4e" stroke-width="2"/><text x="94" y="59">EV (earned value)</text><line x1="66" y1="70" x2="88" y2="70" stroke="#c62f2f" stroke-width="2"/><text x="94" y="74">AC (actual cost)</text></svg>
+<p class="note">Trend over the last 4 periods (slope per period): CPI -0.010, SPI 0.008, SPI(t) 0.004.</p>
+</section>
+<section class="card">
+<h2>Logistics Zone B <span class="badge GREEN">GREEN</span></h2>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="S-curve of planned value, earned value and actual cost for Logistics Zone B"><line x1="56" y1="266.0" x2="704" y2="266.0" stroke="#e6e9ee"/><text x="50" y="270.0" text-anchor="end">0</text><line x1="56" y1="203.0" x2="704" y2="203.0" stroke="#e6e9ee"/><text x="50" y="207.0" text-anchor="end">10M</text><line x1="56" y1="140.0" x2="704" y2="140.0" stroke="#e6e9ee"/><text x="50" y="144.0" text-anchor="end">20M</text><line x1="56" y1="77.0" x2="704" y2="77.0" stroke="#e6e9ee"/><text x="50" y="81.0" text-anchor="end">30M</text><line x1="56" y1="14.0" x2="704" y2="14.0" stroke="#e6e9ee"/><text x="50" y="18.0" text-anchor="end">40M</text><text x="56.0" y="281" text-anchor="middle">0</text><text x="191.0" y="281" text-anchor="middle">5</text><text x="326.0" y="281" text-anchor="middle">10</text><text x="461.0" y="281" text-anchor="middle">15</text><text x="596.0" y="281" text-anchor="middle">20</text><text x="380.0" y="296" text-anchor="middle">Period</text><line x1="56" y1="266" x2="704" y2="266" stroke="#9aa3b0"/><line x1="56" y1="14" x2="56" y2="266" stroke="#9aa3b0"/><line x1="326.0" y1="14" x2="326.0" y2="266" stroke="#9aa3b0" stroke-dasharray="3 3"/><text x="322.0" y="24" text-anchor="end">data date</text><path d="M56.0,266.0 L83.0,264.0 L110.0,259.1 L137.0,252.2 L164.0,244.2 L191.0,237.6 L218.0,230.8 L245.0,221.0 L272.0,209.5 L299.0,197.1 L326.0,185.2 L353.0,177.3 L380.0,170.5 L407.0,158.0 L434.0,145.5 L461.0,133.0 L488.0,120.5 L515.0,108.0 L542.0,102.2 L569.0,96.4 L596.0,90.7 L623.0,84.9 L650.0,79.1 L677.0,73.3 L704.0,67.6" fill="none" stroke="#2f62c9" stroke-width="2" stroke-dasharray="6 3"/><path d="M56.0,266.0 L83.0,264.0 L110.0,259.3 L137.0,252.5 L164.0,244.6 L191.0,238.1 L218.0,231.3 L245.0,221.9 L272.0,210.8 L299.0,199.0 L326.0,187.5" fill="none" stroke="#c62f2f" stroke-width="2"/><path d="M56.0,266.0 L83.0,264.0 L110.0,259.1 L137.0,252.1 L164.0,244.0 L191.0,237.2 L218.0,230.4 L245.0,221.0 L272.0,210.1 L299.0,198.7 L326.0,187.7" fill="none" stroke="#1e8e4e" stroke-width="2"/><line x1="66" y1="40" x2="88" y2="40" stroke="#2f62c9" stroke-width="2" stroke-dasharray="6 3"/><text x="94" y="44">PV (planned value)</text><line x1="66" y1="55" x2="88" y2="55" stroke="#1e8e4e" stroke-width="2"/><text x="94" y="59">EV (earned value)</text><line x1="66" y1="70" x2="88" y2="70" stroke="#c62f2f" stroke-width="2"/><text x="94" y="74">AC (actual cost)</text></svg>
+<p class="note">Trend over the last 4 periods (slope per period): CPI -0.008, SPI -0.011, SPI(t) -0.007.</p>
+</section>
+</main>
+</body>
+</html>

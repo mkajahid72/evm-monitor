@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "evm-monitor: earned-value performance monitoring and early-warning reporting for development project portfolios"
+type: software
+authors:
+  - name: "MKA Shahinoor Rahman Jahid"
+version: 0.1.0
+date-released: 2026-12-29
+license: MIT
+keywords:
+  - earned value management
+  - earned schedule
+  - project controls
+  - real estate development
+  - industrial parks

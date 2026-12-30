@@ -1,0 +1,44 @@
+# SYNTHETIC ILLUSTRATIVE DATA - invented for demonstration; not real project data. Values are cumulative to date.
+project,work_package,period,planned_value,earned_value,actual_cost
+Industrial Park A,Site preparation and grading,1,311000,279000,275000
+Industrial Park A,Site preparation and grading,2,1089000,971000,959000
+Industrial Park A,Site preparation and grading,3,2100000,1877000,1862000
+Industrial Park A,Site preparation and grading,4,3111000,2810000,2799000
+Industrial Park A,Site preparation and grading,5,3889000,3602000,3602000
+Industrial Park A,Site preparation and grading,6,4200000,4100000,4116000
+Industrial Park A,Site preparation and grading,7,4200000,4200000,4234000
+Industrial Park A,Internal roads and drainage,3,279000,257000,265000
+Industrial Park A,Internal roads and drainage,4,1016000,899000,944000
+Industrial Park A,Internal roads and drainage,5,2057000,1762000,1887000
+Industrial Park A,Internal roads and drainage,6,3250000,2716000,2968000
+Industrial Park A,Internal roads and drainage,7,4443000,3660000,4084000
+Industrial Park A,Internal roads and drainage,8,5484000,4523000,5154000
+Industrial Park A,Internal roads and drainage,9,6221000,5254000,6118000
+Industrial Park A,Internal roads and drainage,10,6500000,5824000,6933000
+Industrial Park A,Utilities and substation,4,274000,272000,274000
+Industrial Park A,Utilities and substation,5,1019000,1003000,1015000
+Industrial Park A,Utilities and substation,6,2117000,2069000,2105000
+Industrial Park A,Utilities and substation,7,3450000,3353000,3431000
+Industrial Park A,Utilities and substation,8,4900000,4743000,4882000
+Industrial Park A,Utilities and substation,9,6350000,6131000,6349000
+Industrial Park A,Utilities and substation,10,7683000,7419000,7728000
+Industrial Park A,Standard factory shells,9,295000,295000,299000
+Industrial Park A,Standard factory shells,10,1111000,1111000,1145000
+Logistics Zone B,Land grading and fill,1,322000,322000,312000
+Logistics Zone B,Land grading and fill,2,1091000,1091000,1057000
+Logistics Zone B,Land grading and fill,3,2009000,2009000,1945000
+Logistics Zone B,Land grading and fill,4,2778000,2778000,2687000
+Logistics Zone B,Land grading and fill,5,3100000,3100000,2995000
+Logistics Zone B,Access road and gate complex,3,185000,193000,191000
+Logistics Zone B,Access road and gate complex,4,681000,713000,702000
+Logistics Zone B,Access road and gate complex,5,1400000,1466000,1441000
+Logistics Zone B,Access road and gate complex,6,2252000,2359000,2313000
+Logistics Zone B,Access road and gate complex,7,3148000,3292000,3220000
+Logistics Zone B,Access road and gate complex,8,4000000,4165000,4063000
+Logistics Zone B,Access road and gate complex,9,4719000,4874000,4744000
+Logistics Zone B,Access road and gate complex,10,5215000,5312000,5157000
+Logistics Zone B,Warehouse block 1,6,236000,195000,203000
+Logistics Zone B,Warehouse block 1,7,889000,747000,783000
+Logistics Zone B,Warehouse block 1,8,1875000,1606000,1698000
+Logistics Zone B,Warehouse block 1,9,3111000,2714000,2893000
+Logistics Zone B,Warehouse block 1,10,4514000,4009000,4311000

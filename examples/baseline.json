@@ -1,0 +1,71 @@
+{
+  "_note": "SYNTHETIC, ILLUSTRATIVE DATA ONLY. Project names, budgets and progress figures are invented for demonstration and do not describe any real project.",
+  "start_date": "2026-01-01",
+  "period_unit": "month",
+  "thresholds": {
+    "cpi_amber": 0.95,
+    "cpi_red": 0.9,
+    "spi_amber": 0.95,
+    "spi_red": 0.9,
+    "consecutive_periods": 3,
+    "trend_periods": 4
+  },
+  "work_packages": [
+    {
+      "project": "Industrial Park A",
+      "work_package": "Site preparation and grading",
+      "bac": 4200000,
+      "planned_start": 0,
+      "planned_duration": 6
+    },
+    {
+      "project": "Industrial Park A",
+      "work_package": "Internal roads and drainage",
+      "bac": 6500000,
+      "planned_start": 2,
+      "planned_duration": 8
+    },
+    {
+      "project": "Industrial Park A",
+      "work_package": "Utilities and substation",
+      "bac": 9800000,
+      "planned_start": 3,
+      "planned_duration": 10
+    },
+    {
+      "project": "Industrial Park A",
+      "work_package": "Standard factory shells",
+      "bac": 15000000,
+      "planned_start": 8,
+      "planned_duration": 12
+    },
+    {
+      "project": "Logistics Zone B",
+      "work_package": "Land grading and fill",
+      "bac": 3100000,
+      "planned_start": 0,
+      "planned_duration": 5
+    },
+    {
+      "project": "Logistics Zone B",
+      "work_package": "Access road and gate complex",
+      "bac": 5400000,
+      "planned_start": 2,
+      "planned_duration": 9
+    },
+    {
+      "project": "Logistics Zone B",
+      "work_package": "Warehouse block 1",
+      "bac": 12000000,
+      "planned_start": 5,
+      "planned_duration": 12
+    },
+    {
+      "project": "Logistics Zone B",
+      "work_package": "Warehouse block 2",
+      "bac": 11000000,
+      "planned_start": 12,
+      "planned_duration": 12
+    }
+  ]
+}
